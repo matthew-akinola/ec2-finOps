@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash 
 
 # Check if region parameter is provided
 if [ -z "$1" ]; then
