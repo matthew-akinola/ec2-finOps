@@ -11,7 +11,7 @@ region=$1
 
 # Check if JSON file exists
 if [ ! -f "instance.json" ]; then
-    echo "Error: instance.json file not found"
+    echo "Error: instance.json file not found" 
     exit 1
 fi
 
